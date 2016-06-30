@@ -1,6 +1,10 @@
-## Predefined methods
+# Fields
 
-`register("<question>","<function>");`
+## Creating Fields
+
+`$<name> = 0;`
+
+# Methods
 
 ## Creating functions
 
@@ -12,8 +16,21 @@ function handler(){
 
 `function <name>(){//Code};`
 
-## List of provided features:
+## Special methods
 
+`register("<question>","<function>");`
+
+#Planned Features:
+
+* String
+ * replace()
+ * trim()
+ * length()
+
+* Client
+ * getIp()
+ * getUserAgent()
+ * getBrowser()
 
 
 
