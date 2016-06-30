@@ -1,1 +1,1 @@
-By Jeddsan & NoRelect
+By [Jeddsan](https://github.com/Jeddsan)& [NoRelect](https://github.com/NoRelect)
