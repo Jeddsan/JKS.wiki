@@ -1,3 +1,9 @@
+# Statement
+
+The simplest form in this language is the statement. 
+A statement has the following structure:
+`<statement>;`
+
 # Fields
 
 ## Creating Fields
@@ -27,6 +33,32 @@ Functions can be one one or more lines. Statements inside functions are separate
 Register a question that can be asked with a function that gets executed when it is asked. 
 
 **Planned:** Create placeholders inside the question and get them inside the function associated.
+
+# Data types
+
+All variables are created without specifying the datatype. The datatype can be one of the following:
+
+* Integer
+* Float
+* Double
+* Boolean
+* String
+
+# Operators
+
+`+ Addition`
+
+`- Subtraction`
+
+`* Multiplication`
+
+`/ Division`
+
+`% Modulus`
+
+`= Assignment`
+
+`. Concaternate strings`
 
 #Planned Features:
 
